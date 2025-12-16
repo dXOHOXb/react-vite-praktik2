@@ -1,0 +1,75 @@
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.student-info, .courses, .time, .status {
+  background-color: #f5f5f5;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border-left: 4px solid #007bff;
+}
+
+.alert {
+  background-color: #fff3cd;
+  border: 1px solid #ff5100;
+  padding: 15px;
+  border-radius: 5px;
+  color: #856404;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-details {
+  background-color: #e8f5e8;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+
+/* Gaya untuk ProductCard */
+.product-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product-card h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.product-card .price {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #28a745; /* Warna hijau untuk harga normal */
+}
+
+/* Gaya untuk kondisi Stok Habis (gray style) */
+.product-card.sold-out {
+  opacity: 0.6;
+  border-color: #999;
+}
+
+.product-card .out-of-stock {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #6c757d; /* Warna abu-abu */
+}
